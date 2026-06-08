@@ -1,0 +1,22 @@
+<!-- 慢拾好物 — 方案A 主头像 800×800（手作风，透明背景） -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <!-- 透明背景：没有外层背景 rect -->
+  <!-- 圆形底与叶子装饰 -->
+  <g transform="translate(120,120)">
+    <circle cx="260" cy="260" r="260" fill="#EFDCCF"/>
+    <path d="M420 120c30 10 60 40 52 80-8 40-56 64-86 52" fill="#8FD8B6" opacity="0.95"/>
+    <path d="M470 180c10 30-6 68-40 84" stroke="#C8EBD8" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 购物袋简化图形 -->
+  <g transform="translate(180,180)">
+    <rect x="0" y="60" rx="20" ry="20" width="240" height="200" fill="#D9BFA6"/>
+    <path d="M60 60 q20 -36 60 -36 q40 0 60 36" fill="none" stroke="#A07F6A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="200" cy="40" rx="22" ry="10" fill="#8FD8B6" transform="rotate(-20 200 40)"/>
+  </g>
+  <!-- 右侧文字 -->
+  <g font-family="PingFang SC, 'Microsoft Yahei', sans-serif" fill="#3B3935">
+    <text x="480" y="330" font-size="140" font-weight="700">慢拾</text>
+    <text x="480" y="420" font-size="58" font-weight="500">好物</text>
+    <text x="480" y="490" font-size="26" fill="#7A6B61">慢慢挑，慢慢好</text>
+  </g>
+</svg>
